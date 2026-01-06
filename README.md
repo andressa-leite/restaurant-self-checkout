@@ -4,7 +4,7 @@
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Para acessar o site, basta entrar neste link: https://fullstackweek-donalds-eight.vercel.app/fsw-donalds
+Para acessar o site, basta entrar neste link: https://fsw-donalds-pi.vercel.app/fsw-donalds
 
 # ✨ Sobre o Projeto
 
